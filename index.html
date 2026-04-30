@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JH TECH CODE | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button onclick="logout()" class="btn-logout">Cerrar Sesión</button>
+        <h1>JH TECH <span>CODE</span></h1>
+    </header>
+
+    <div class="container">
+        <div class="video-grid">
+            <div class="video-card">
+                <video controls><source src="video 1.mp4" type="video/mp4"></video>
+                <div class="video-info">
+                    <span class="badge">Sistemas</span>
+                    <h3>Proyecto de Desarrollo 01</h3>
+                    <p>Análisis técnico y demostración de procesos avanzados.</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <video controls><source src="video 2.mp4" type="video/mp4"></video>
+                <div class="video-info">
+                    <span class="badge">E-Commerce</span>
+                    <h3>Interface JH TECH</h3>
+                    <p>Arquitectura visual y experiencia de usuario del sitio.</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <video controls><source src="video 3.mp4" type="video/mp4"></video>
+                <div class="video-info">
+                    <span class="badge">Hardware</span>
+                    <h3>Pruebas de Rendimiento</h3>
+                    <p>Evaluación de componentes y optimización de recursos.</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="reviews-section">
+            <h2>Reseñas de la Comunidad</h2>
+            <div class="review-form">
+                <textarea id="reviewText" placeholder="¿Qué te parecieron los videos de JH TECH?"></textarea>
+                <button onclick="saveReview()" class="btn-review">Publicar Reseña</button>
+            </div>
+            <div id="reviewsContainer" class="reviews-display"></div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 JH TECH CODE - Innovación en Computación e Informática
+    </footer>
+
+    <script src="auth.js"></script>
+    <script>
+        function logout() {
+            localStorage.removeItem('isLogged');
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>

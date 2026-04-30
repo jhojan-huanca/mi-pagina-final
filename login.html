@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso | JH TECH CODE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card" id="loginForm">
+            <h2>JH TECH <span>LOGIN</span></h2>
+            <input type="text" id="userLog" placeholder="Usuario">
+            <input type="password" id="passLog" placeholder="Contraseña">
+            <button class="btn-auth" onclick="login()">Entrar</button>
+            <p class="toggle-link" onclick="toggleAuth()">¿No tienes cuenta? Regístrate aquí</p>
+        </div>
+
+        <div class="auth-card" id="registerForm" style="display: none;">
+            <h2>JH TECH <span>REGISTRO</span></h2>
+            <input type="text" id="userReg" placeholder="Crea tu Usuario">
+            <input type="password" id="passReg" placeholder="Crea tu Contraseña">
+            <button class="btn-auth" onclick="register()">Crear Cuenta</button>
+            <p class="toggle-link" onclick="toggleAuth()">¿Ya tienes cuenta? Inicia sesión</p>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
